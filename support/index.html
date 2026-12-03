@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sundial Support</title>
+<style>:root { --ground: #f4f0e8; --ink: #1c1a17; --muted: #655e53; --line: #ddd5c8; --accent: #a34b16; }
+@media (prefers-color-scheme: dark) {
+  :root { --ground: #141311; --ink: #f2ede4; --muted: #a9a194; --line: #36322d; --accent: #f0a04b; }
+}
+body { margin: 0; background: var(--ground); color: var(--ink);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main, footer { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+footer { padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0 0 1rem; }
+h2 { font-size: 1.375rem; margin: 2.25rem 0 0.5rem; }
+h3 { font-size: 1.0625rem; margin: 1.75rem 0 0.25rem; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+a[aria-current] { color: inherit; text-decoration: none; font-weight: 600; }
+li + li { margin-top: 0.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sundial Support</h1>
+<p>Questions, problems or ideas? Email <a href="mailto:contact.sundial.app@gmail.com">contact.sundial.app@gmail.com</a> with your Sundial version (shown under About), your device model and its system version. Please don't send event titles, Notes, Timeline titles or photos unless they're needed to explain the problem.</p>
+<p>You can also report a bug or suggest a feature at <a href="https://github.com/kingga/sundial-public/issues">github.com/kingga/sundial-public/issues</a>, if you have a GitHub account. Everything posted there is public, so email for anything private.</p>
+<h2>Questions</h2>
+<h3>Where are my events stored?</h3>
+<p>Only on your device, and so are your Notes and Timelines. Sundial has no account or cloud sync.</p>
+<h3>How do I move my events to a new device?</h3>
+<p>Your events, Notes and Timelines move with your device's backup or transfer (iCloud Backup or Quick Start on iPhone and iPad; Google backup or phone-to-phone transfer on Android), if Sundial is included in it.</p>
+<h3>What does archiving do?</h3>
+<p>It moves an event, with its Note, to Archived, out of the way. An event that repeats stops where it is, with its history, and its Reminders pause; restoring it adds the dates that passed meanwhile to its history. Open Archived with the box icon at the top of the home screen; you can restore or delete the event there. An archived event stays in its Timelines, marked as Archived, but can't be newly added to one.</p>
+<h3>Can I get back an event I deleted?</h3>
+<p>Tap Undo, which shows for a few seconds after you delete. After that, Sundial can't bring it back. Deleting an event that repeats deletes all its dates, with their Notes, and Undo brings them all back.</p>
+<h3>Why isn't my widget up to date?</h3>
+<p>Your device decides when widgets refresh. On Android, allowing Alarms &amp; reminders helps widgets for timed events change on time. If a widget still looks wrong, open Sundial.</p>
+<h3>What happens if I delete Sundial?</h3>
+<p>Its events, Notes, Timelines and photos are removed from your device. Backups you've already made may still contain them, depending on your settings.</p>
+<h2>Repeating events</h2>
+<h3>How do I make an event repeat?</h3>
+<p>Make or edit an event and tap Repeats. Choose how often (every so many hours, days, months or years, or on a day or weekday of the month) and, if you like, a date for it to end. When a date passes, Sundial adds the next one. Repeating events are part of Free Sundial and count as one event towards its limit of 3, however many dates they have.</p>
+<h3>What is kept of the dates that have passed?</h3>
+<p>A repeating event keeps a History: each past date with its own title and Note. Open the event and tap History to look back; the Note you write carries forward to the next date. Archiving pauses a repeating event, and restoring it carries on.</p>
+<h3>Can I stop or change how an event repeats?</h3>
+<p>Edit the event and tap Repeats to change how often it repeats, or to set an end date. Dates already in its History stay. Deleting the event deletes all its dates, with their Notes, and Undo brings them back.</p>
+<h2>Notes</h2>
+<h3>What is a Note?</h3>
+<p>Text you keep with an event, such as plans, a packing list or links. Each event can have one. Notes are part of Free Sundial.</p>
+<h3>How do I add or change a Note?</h3>
+<p>Open the event and tap its Note, under the countdown, or beside it when the screen is wider than it is tall. If there isn't one yet, tap Add a note. At twice the usual text size or larger, tap the Note button beside Edit instead. What you write there is saved as you go. When the screen is wider than it is tall, you can hide the Note, and show it again, with the handle at its edge.</p>
+<p>You can also tap the Note row while making or editing an event. The Note is then saved when you tap Save, and if you've changed it, closing the editor first asks whether to discard your changes.</p>
+<h3>What can I put in a Note?</h3>
+<p>Text with headings, subheadings, bold, italic, underline and strikethrough, checklists, bulleted lists and numbered lists. Tap a checklist item's box to tick it. Pasted text comes in without its formatting.</p>
+<h3>How do links work?</h3>
+<p>Web addresses that start with http://, https:// or www., or whose site name ends in .com, .net, .org, .nz, .au or .uk, become links when you paste them, or once you type a space or a new line after them. With the keyboard hidden, tap a link to open it.</p>
+<h3>How do I delete a Note?</h3>
+<p>Clear all its text. Deleting an event deletes its Note too, and Undo, which shows for a few seconds, brings both back. An event that repeats has a Note for each date, and deleting it deletes them all.</p>
+<h3>Do Notes show on widgets or in Reminders?</h3>
+<p>No.</p>
+<h2>Timelines</h2>
+<h3>What is a Timeline?</h3>
+<p>A title with the events you choose under it, shown in date order with the time between them. Events that count down and events that count up can share one, an event can be in several, and a Today marker parts past from future.</p>
+<h3>How do I make one?</h3>
+<p>Timelines need Sundial Pro or the free 3-day Trial (see below). Open the Timelines tab and tap New Timeline. Give it a title, tap Add Events to choose from your events or New Event to make one, then tap Save. A new event made there counts towards Free Sundial's limit, and is kept even if you cancel the Timeline.</p>
+<h3>How do I change or delete a Timeline?</h3>
+<p>Open it. Edit, at the top, renames it and removes events, Add Events adds more, and Delete deletes it. Only adding events needs Pro or a trial. Deleting a Timeline never deletes its events, and Undo shows for a few seconds afterwards.</p>
+<h3>What happens if I delete an event that's in a Timeline?</h3>
+<p>Sundial first tells you which Timelines it's in. If you go ahead, the event is deleted and taken out of them, and the Timelines stay. Undo, which shows for a few seconds, puts the event back in them.</p>
+<h3>Do Timelines have widgets or Reminders?</h3>
+<p>No. The events in them keep their own.</p>
+<h2>Reminders</h2>
+<h3>When do Reminders come?</h3>
+<p>Remind me is on for every new event that counts down. Sundial reminds you on the day: at 8:00 am wherever you are for an all-day event, or at the moment itself for a timed event. You can add one Early Reminder too: 1 day, 2 days or 1 week before an all-day event, or 15 minutes, 1 hour, 1 day or 1 week before a timed event. Events that count up from a past date have no Reminders.</p>
+<h3>How do I turn Reminders off?</h3>
+<p>For one event, edit it and turn off Remind me. Archiving or deleting an event also cancels its Reminders. To stop them all, turn off notifications for Sundial in your device's settings: on iPhone or iPad, Settings, then Notifications, then Sundial; on Android, Sundial's app info, then Notifications.</p>
+<h3>Why didn't a Reminder arrive?</h3>
+<ul>
+<li>Check that Sundial may send notifications. If you said no when Sundial asked, edit an event that counts down and tap Open Settings under &quot;Notifications are off for Sundial&quot;. Once you turn notifications on and go back to Sundial, your Reminders come back without editing anything.</li>
+<li>On Android, allow Alarms &amp; reminders for Sundial (in Settings, under special app access) so Reminders arrive on time. Without it, Android may show one up to about an hour late.</li>
+<li>Do Not Disturb, a Focus or a notification summary can hold Reminders back or silence them. Allow Sundial in it if you want them straight away.</li>
+<li>On Android, battery settings that restrict Sundial can delay Reminders. If you force stop Sundial, Android cancels its Reminders until you open Sundial again.</li>
+<li>A Reminder whose time had already passed when you saved the event isn't shown.</li>
+<li>Opening Sundial sets up its Reminders again.</li>
+</ul>
+<h2>Sundial Pro</h2>
+<h3>What does Sundial Pro add?</h3>
+<p>Free Sundial keeps up to 3 events; archived events don't count. It has every other feature, widgets and Notes included, except creating Timelines and adding events to them. Sundial Pro is a single purchase that lets you keep as many events as you like and adds Timelines. See the <a href="../terms/">Terms of Use</a> for details.</p>
+<h3>Can I try Pro first?</h3>
+<p>On iPhone and iPad, yes: once, free, for 3 days. Open About in Sundial, tap Try Pro free, read what the Trial is, then tap Try Pro free again. It's also offered when you try to add a fourth event. The Trial includes Timelines. The days left show in About. Android has no Trial.</p>
+<h3>What happens when the Trial ends?</h3>
+<p>Every event, Timeline and widget keeps working, and nothing is deleted or charged. Unless you buy Pro, you can't create Timelines or add events to them, and can't add or restore events until you have fewer than 3 that aren't archived. Reinstalling Sundial doesn't start the Trial again.</p>
+<h3>How do I get Pro back on a new device?</h3>
+<p>Sign in with the same Apple ID or Google account you bought it with, and open Sundial: Pro usually comes back by itself. If it doesn't, open About and tap Restore Purchases.</p>
+<h3>My purchase says &quot;Waiting for approval&quot;</h3>
+<p>The purchase is waiting for a parent or family organiser to approve it or for a payment to clear. Pro, or the trial you were starting, turns on by itself once it does; you don't need to keep Sundial open.</p>
+<h3>How do I redeem a code?</h3>
+<p>On iPhone or iPad, open About in Sundial and tap Redeem code. On Android, redeem it in the Google Play Store app: tap your profile picture, then Payments &amp; subscriptions, then Redeem code. If Pro isn't on when you go back to Sundial, open About and tap Restore Purchases.</p>
+<h3>How do I get a refund?</h3>
+<p>Refunds are handled by the store you bought from. On iPhone or iPad, use Apple's <a href="https://reportaproblem.apple.com">Report a Problem</a> page. On Android, see <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund help</a>. Your events stay as they are either way.</p>
+<p><a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a></p>
+</main>
+<footer>
+<nav aria-label="Sundial pages"><a href="../">Sundial</a> · <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Use</a> · <a href="../support/" aria-current="page">Support</a></nav>
+</footer>
+</body>
+</html>
